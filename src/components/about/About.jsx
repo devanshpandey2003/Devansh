@@ -1,103 +1,111 @@
-import React from 'react';
-import './About.css';
-import Image from '../../assets/avatar-2.svg';
-import Resume from '../../assets/Devansh_Pandey_CV.pdf';
-import AboutBox from './AboutBox';
+import React from "react";
+import "./About.css";
+import Image from "../../assets/avatar-2.svg";
+import Resume from "../../assets/Devansh_Pandey_CV.pdf";
+import AboutBox from "./AboutBox";
 
 const About = () => {
-    const downloadResume = async () => {
-        window.open(Resume, '_blank');
-    }
+  const downloadResume = () => {
+    window.open(Resume, "_blank");
+  };
 
+  return (
+    <section className="about container section" id="about">
+      <h2 className="section__title">About Me</h2>
 
-    return (
-        <section className="about container section" id="about">
-            <h2 className="section__title">About Me </h2>
+      <div className="about__container grid">
+        <img src={Image} alt="" className="about__img" />
 
-            <div className="about__container grid">
-                <img src={Image} alt="" className='about__img' />
+        <div className="about__data grid">
+          <div className="about__info">
+            <p className="about__description">
+              Hello! I'm Devansh, based in Indore, India. I recently completed
+              my B.Tech in Computer Science at SGSITS Indore, and I'm now
+              working as a Software Engineer at Infosys.
+              <br />
+              <br />
+              I'm passionate about building scalable backend systems and applied
+              AI products. Over the past year I've designed containerized
+              microservices, integrated dozens of APIs, built LLM-powered
+              features for production apps, and taught AI/ML to learners as a
+              curriculum developer. I've also built multi-agent LLM systems and
+              real-time computer vision projects, and my research on cricket
+              shot classification was accepted for publication in IEEE Xplore.
+              <br />
+              <br />
+              Here are a few technologies I've been working with recently:
+            </p>
 
-                <div className="about__data grid">
-                    <div className="about__info">
-                       <p className="about__description">
-    Hello! I'm Devansh, based in Indore, India. I'm currently pursuing my B.Tech in Computer Science at SGSITS Indore, where I'm exploring core subjects like Operating Systems, Data Structures, AI, and Machine Learning.<br /><br />
-    Fast forward to today, and it’s been an incredible journey filled with hands-on projects and internships. I’m passionate about building impactful software, especially in the fields of AI/ML and web development. Right now, I’m focused on expanding my portfolio through personal and collaborative projects, while continuing to grow as a Software Engineer.<br /><br />
-    Here are a few technologies I’ve been working with recently:
-</p>
+            <h4 className="about__tech-category">Languages &amp; Databases</h4>
+            <ul className="about__list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>SQL</li>
+              <li>PostgreSQL</li>
+              <li>Redis</li>
+            </ul>
 
-<h4 className="about__tech-category">Web Development</h4>
-<ul className="about__list">
-    <li>JavaScript</li>
-    <li>React.js</li>
-    <li>Next.js</li>
-    <li>Node.js</li>
-    <li>Express.js</li>
-    <li>PostgreSQL</li>
-    <li>Tailwind CSS</li>
-    <li>ShadCN UI</li>
-</ul>
+            <h4 className="about__tech-category">Web &amp; Backend</h4>
+            <ul className="about__list">
+              <li>React.js</li>
+              <li>Next.js</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>Flask</li>
+              <li>FastAPI</li>
+              <li>REST APIs</li>
+              <li>Tailwind CSS</li>
+              <li>ShadCN UI</li>
+            </ul>
 
-<h4 className="about__tech-category">AI / ML</h4>
-<ul className="about__list">
-    <li>Python</li>
-    <li>TensorFlow</li>
-    <li>Keras</li>
-    <li>OpenCV</li>
-    <li>MediaPipe</li>
-    <li>Scikit-learn</li>
-    <li>NLTK</li>
-    <li>Prompt Engineering (OpenAI API)</li>
-</ul>
+            <h4 className="about__tech-category">
+              Systems &amp; Infrastructure
+            </h4>
+            <ul className="about__list">
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>Microservices</li>
+              <li>Distributed Systems</li>
+              <li>AWS</li>
+              <li>CI/CD</li>
+              <li>Model Serving</li>
+              <li>System Design</li>
+            </ul>
 
-                        <button className="btn" onClick={downloadResume}>Donwload CV</button>
-                    </div>
+            <h4 className="about__tech-category">AI / ML</h4>
+            <ul className="about__list">
+              <li>PyTorch</li>
+              <li>TensorFlow</li>
+              <li>Scikit-learn</li>
+              <li>OpenCV</li>
+              <li>MediaPipe</li>
+              <li>Transformers</li>
+              <li>NLP</li>
+            </ul>
 
-                    {/* <div className="about__skills grid">
-                        <div className="skills__data">
-                            <div className="skills__titles">
-                                <h3 className="skills__name">Development</h3>
-                                <span className="skills__number">90%</span>
-                            </div>
+            <h4 className="about__tech-category">LLMs &amp; Agents</h4>
+            <ul className="about__list">
+              <li>LangChain</li>
+              <li>LangGraph</li>
+              <li>RAG</li>
+              <li>FAISS</li>
+              <li>Multi-Agent Systems</li>
+              <li>Tool Calling</li>
+              <li>Prompt Engineering (OpenAI API)</li>
+            </ul>
 
-                            <div className="skills__bar">
-                                <span className="skills__percentage development">
+            <button className="btn" onClick={downloadResume}>
+              Download CV
+            </button>
+          </div>
+        </div>
+      </div>
 
-                                </span>
-                            </div>
-                        </div>
+      <AboutBox />
+    </section>
+  );
+};
 
-                        <div className="skills__data">
-                            <div className="skills__titles">
-                                <h3 className="skills__name">UI/UX Design</h3>
-                                <span className="skills__number">80%</span>
-                            </div>
-
-                            <div className="skills__bar">
-                                <span className="skills__percentage ui__design">
-
-                                </span>
-                            </div>
-                        </div>
-
-                        <div className="skills__data">
-                            <div className="skills__titles">
-                                <h3 className="skills__name">Photography</h3>
-                                <span className="skills__number">60%</span>
-                            </div>
-
-                            <div className="skills__bar">
-                                <span className="skills__percentage photography">
-
-                                </span>
-                            </div>
-                        </div>
-                    </div> */}
-                </div>
-            </div>
-
-            <AboutBox />
-        </section>
-    )
-}
-
-export default About
+export default About;
