@@ -1,18 +1,36 @@
 const WorkExperience = [
   {
     id: 1,
-    company: "Desi Link Singapore",
-    yearsActive: "June 2025 – Aug 2025",
-    title: "Software Developer Intern",
-    information: [
-      "Developed Flask-based authentication microservices and deployed them using Docker for secure and modular access control.",
-      "Integrated core backend APIs serving multiple client apps, improving system modularity and deployment speed by 25%.",
-      "Collaborated directly with the founding engineering team to design scalable service architecture and database interactions.",
-      "Improved CI/CD workflow and deployment consistency through containerized environments and API orchestration.",
-    ],
+    company: "Infosys",
+    yearsActive: "Aug 2026 – Present",
+    title: "Software Engineer",
+    information: ["Working on software development as part of a project team."],
   },
   {
     id: 2,
+    company: "Digital Veda",
+    yearsActive: "May 2026 – Aug 2026",
+    title: "AI & ML Instructor | Curriculum Developer",
+    information: [
+      "Designed and delivered an end-to-end AI/ML curriculum spanning regression, classification, deep learning, and generative AI, across conceptual and advanced mathematical tracks.",
+      "Authored 15+ lecture modules with hands-on Python notebooks and projects.",
+      "Mentored learners on end-to-end ML workflows, model evaluation, and real-world deployment.",
+    ],
+  },
+  {
+    id: 3,
+    company: "Desi Link",
+    yearsActive: "June 2025 – May 2026",
+    title: "Full Stack & Backend Engineer",
+    information: [
+      "Designed the end-to-end architecture of production-grade Next.js applications, containerized with Docker and orchestrated on Kubernetes, for 3 enterprise clients.",
+      "Architected and integrated 30+ third-party and internal APIs, enabling data exchange, workflow automation, and real-time synchronization.",
+      "Designed and deployed 5+ microservices using Python, Flask, and Docker, including authentication services for secure and modular access control, improving reliability and maintainability.",
+      "Integrated LLM-powered features and AI workflows into production applications, delivering 20+ business-critical features from concept to deployment in close collaboration with founders and stakeholders.",
+    ],
+  },
+  {
+    id: 4,
     company: "Parsewave.ai",
     yearsActive: "Freelance Project — May 2025",
     title: "Automation Developer (Terminal Bench Tasks)",
@@ -24,7 +42,7 @@ const WorkExperience = [
     ],
   },
   {
-    id: 3,
+    id: 5,
     company: "YBI Foundation",
     yearsActive: "July 2024 – Aug 2024",
     title: "AI & ML Intern",
